@@ -2,6 +2,8 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retroventures_hayden)
 
+📸 Instagram: [@triple_dino07](https://www.instagram.com/p/DhBV4nzkwjS/)
+
 Field notes from the workbench — documenting fuzzing experiments, homebrew dev, console modding, and jailbreak progress across every device on the bench: Switch 2, 3DS, and whatever is next. Wins, crashes, near-bricks, and everything in between.
 
 Run by [RetroVentures-Hayden](https://github.com/RetroVentures-Hayden) — also the home of [SnaccMart](https://github.com/RetroVentures-Hayden/SnaccMart), a homebrew app store for Nintendo Switch 2.
